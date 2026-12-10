@@ -2,7 +2,6 @@
 title: "Welcome to My GitHub Page 🌱"
 ---
 
-# Welcome to My GitHub Page 🌱
 
 Hi, I'm **Andreu**. I live on the Gulf Coast of Alabama and spend a lot of my time at the crossroads of **gardening** and **technology**.
 
